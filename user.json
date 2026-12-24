@@ -1,0 +1,28 @@
+{
+    "users": [
+        {
+            "username": "fromis9",
+            "password": "1234"
+        },
+        {
+            "username": "0",
+            "password": "0"
+        },
+        {
+            "username": "fromis8",
+            "password": "1234"
+        },
+        {
+            "username": "fomis7",
+            "password": "1234"
+        },
+        {
+            "username": "fromis6",
+            "password": "1234"
+        },
+        {
+            "username": "ham9301",
+            "password": "1234"
+        }
+    ]
+}
